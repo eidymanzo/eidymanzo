@@ -20,7 +20,7 @@ Software Developer | Data Engineering & AI | Microsoft Certified
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
 Software Developer with a Higher Diploma in Multiplatform Application Development (DAM), Microsoft professional certifications and ongoing specialization in Data Engineering, Artificial Intelligence and Big Data.
 
@@ -36,7 +36,7 @@ I am passionate about building software applications and data-driven solutions t
 
 ---
 
-## 🏆 Certifications
+## Certifications
 
 | Certification | Issuer |
 |---|---|
@@ -48,7 +48,7 @@ I am passionate about building software applications and data-driven solutions t
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 ### Software Engineering & Backend
 
