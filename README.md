@@ -120,13 +120,20 @@ adapted for my professional portfolio.
 
 🔗 [View Repository](https://github.com/eidymanzo/TechFix-Portfolio)
 
-### DevLab — Developer Knowledge Hub
+### DevLab — Developer Knowledge Hub & Learning Journal
 
-A technical blog and learning platform featuring reusable components, REST API integration, CRUD operations and responsive design.
+A React-based content management application featuring
+dynamic routing, reusable components, category filtering,
+CRUD operations and browser-local persistence.
 
-**Stack:** React · Vite · JavaScript · React Router · MockAPI
+**Stack:** React 19 · Vite 8 · JavaScript · React Router · LocalStorage · REST API · Netlify
 
-🔗 [Live Demo](https://devlab-react-blog.netlify.app/)
+**Status:** Completed personal project with a live interactive demo.
+
+🔗 [View Repository](https://github.com/eidymanzo/DevLab-Portfolio)
+
+🌐 [Live Demo](https://devlab-portfolio.netlify.app)
+
 
 ### PredictFinance AI
 
