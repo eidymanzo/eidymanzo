@@ -103,11 +103,22 @@ Currently expanding my knowledge of CI/CD, data orchestration and cloud-native a
 
 ### TechFix — Full Stack Repair Management Platform
 
-A web application for managing technical support services, device repairs and business operations.
+A full-stack application for managing IT repair services,
+featuring a REST API, relational data persistence and
+a complete CRUD administration panel.
 
-**Stack:** Java · Spring Boot · Angular · Hibernate · JPA · REST APIs · Oracle
+**Stack:** Java 21 · Spring Boot 4 · Angular 21 · TypeScript · Hibernate · JPA · Oracle Database · REST APIs
 
-**Status:** Completed academic project.
+**Key features:**
+- Full CRUD operations validated in a local environment.
+- Layered backend architecture and REST API integration.
+- Database connectivity through environment variables.
+- Technical documentation and installation instructions.
+
+**Status:** Completed collaborative academic project,
+adapted for my professional portfolio.
+
+🔗 [View Repository](https://github.com/eidymanzo/TechFix-Portfolio)
 
 ### DevLab — Developer Knowledge Hub
 
