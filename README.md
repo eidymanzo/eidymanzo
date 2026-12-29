@@ -101,6 +101,18 @@ Currently expanding my knowledge of CI/CD, data orchestration and cloud-native a
 
 ## 🚀 Featured Projects
 
+### Savings App — FinTech Full Stack
+
+Aplicación de gestión financiera personal con dashboard,
+gestión de cuentas y objetivos de ahorro mediante una API REST.
+
+**Stack:** Java 17 · Spring Boot · React · MySQL ·
+Spring Security · JWT · JUnit · Mockito
+
+**Calidad:** 35 pruebas automatizadas superadas.
+
+[Ver repositorio](https://github.com/eidymanzo/Savings-Portfolio)
+
 ### TechFix — Full Stack Repair Management Platform
 
 A full-stack application for managing IT repair services,
